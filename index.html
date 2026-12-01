@@ -314,6 +314,96 @@ sup{font-size:.45em;vertical-align:.9em;color:var(--lime)}
 .handles img{width:54px;height:54px;flex:none}
 .handles b{color:var(--white);font-family:P;font-weight:600}
 
+
+/* ===== MODO VERTICAL (celular/tablet de pie): documento que se recorre con scroll ===== */
+html.pt,html.pt body{height:auto;overflow-x:hidden;overflow-y:auto;user-select:auto;touch-action:auto}
+.pt #viewport{position:static;perspective:none;overflow:visible;background:var(--navy)}
+.pt #stage{position:static!important;transform:none!important;width:760px!important;height:auto!important;zoom:var(--z,.5);overflow:visible;transform-style:flat;margin:0 auto}
+.pt .slide{position:relative!important;inset:auto!important;opacity:1!important;visibility:visible!important;transform:none!important;transition:none!important;
+  padding:90px 40px 80px!important;justify-content:flex-start!important;overflow:hidden;border-top:1px solid rgba(255,255,255,.07);
+  background:radial-gradient(ellipse 120% 60% at 50% 0%,rgba(29,49,85,.55),transparent 70%)}
+.pt #hud,.pt #black,.pt #rotate{display:none!important}
+.pt #logo{position:static;display:block;width:230px;margin:70px auto 90px}
+.pt h2{font-size:54px!important;white-space:normal!important;max-width:none!important}
+.pt .big{font-size:64px!important;white-space:normal!important}
+.pt .kicker{font-size:22px;margin-bottom:18px!important}
+.pt .lead{font-size:30px}
+.pt .bar{margin-bottom:32px}
+/* 1 */
+.pt #s1{min-height:calc(100svh / var(--z,.5));justify-content:center!important;border-top:0}
+.pt #s1 .rings{right:-360px;top:22%;width:720px;height:720px}
+.pt #s1 h1{font-size:66px}.pt #s1 .m{font-size:52px}.pt #s1 .by{font-size:30px}.pt #s1 .tag{font-size:22px;margin-top:56px;line-height:1.6}
+/* tarjetas */
+.pt .cards{grid-template-columns:1fr!important;gap:22px!important;margin-top:36px!important}
+.pt .card{padding:30px 32px}.pt .card h3{font-size:36px!important;margin:8px 0 10px!important}.pt .card p{font-size:28px!important}
+.pt .ask{font-size:36px;margin-top:36px}
+/* 3 */
+.pt #s3{padding-bottom:280px!important}.pt #s3 .wave{bottom:40px;height:200px}
+/* 4 */
+.pt .stats{grid-template-columns:1fr 1fr;gap:36px 30px;margin-top:36px}
+.pt .stat .v{font-size:104px}.pt .stat p{font-size:26px;margin-top:12px}.pt .stat small{font-size:22px}
+.pt .callout{font-size:30px;padding:26px 30px;margin-top:40px}
+/* 5 costo + espejo */
+.pt .mix{grid-template-columns:1fr;gap:28px}
+.pt .lv{grid-template-columns:1fr;gap:4px;padding:16px 24px}.pt .lv span{font-size:20px}.pt .lv b{font-size:32px}
+.pt #s7 .v{font-size:96px}.pt #s7 .mirror p{font-size:28px}.pt #s7 .wk h3{font-size:26px}
+.pt .foot7{white-space:normal;font-size:30px}
+/* 6 camino */
+.pt #s9 .journey{height:380px;margin-top:30px}
+.pt .node{width:230px;height:230px;margin-top:-115px;font-size:28px;padding:22px}
+.pt .goal{font-size:40px;margin-top:20px}
+.pt #s9{padding-bottom:160px!important}
+/* 7 puerta */
+.pt .dea,.pt .dea.sm{grid-template-columns:1fr;gap:10px}
+.pt .dea .box b{font-size:34px!important}.pt .arrow{transform:rotate(90deg);font-size:64px;line-height:1}
+.pt .quote{font-size:34px!important}
+/* 9 */
+.pt .vs{grid-template-columns:1fr;gap:24px;margin-top:36px}.pt .col h3{font-size:44px}.pt .col li{font-size:30px}
+/* 11 */
+.pt #s15{align-items:center}.pt .aware{font-size:136px;gap:12px}.pt #s15 .sub{font-size:30px}
+/* 12 fases */
+.pt .phases{grid-template-columns:1fr;gap:14px;margin-top:36px}
+.pt .prog{display:none}
+.pt .phase{min-height:0;display:grid;grid-template-columns:84px 1fr;column-gap:20px;align-items:center;padding:20px 24px}
+.pt .phase .L{font-size:72px;grid-row:span 2}.pt .phase h3{font-size:28px;margin:0 0 4px}.pt .phase p{font-size:26px}
+.pt .tools{grid-template-columns:1fr;padding:26px 30px}.pt .tl b{font-size:30px}.pt .tl p{font-size:26px}
+/* 13 vacíos */
+.pt .okhead{font-size:58px;white-space:normal}
+.pt .pc.miss{transform:rotate(-4deg)}
+.pt .eq{flex-wrap:wrap;gap:12px;margin-top:44px}.pt .pc{font-size:28px;padding:14px 20px}.pt .op{font-size:28px}
+.pt .res{margin-top:56px;min-height:170px}.pt .res .why{font-size:36px}.pt .res .emo{font-size:68px}
+/* 14 líder → compañía */
+.pt #s18 .titles{display:contents}
+.pt #s18 .titles h2{position:static;opacity:1!important;font-size:48px!important}
+.pt #s18 .t1{order:1}.pt #s18 .dg.lider{order:2}.pt #s18 .t2{order:3;margin-top:50px}.pt #s18 .dg.orgimg{order:4}
+.pt .dg{position:relative!important;top:auto!important;left:auto!important;flex:none;align-self:center;margin-top:20px}
+.pt .dg.lider{zoom:.6;transform:none!important;opacity:1!important}
+.pt .dg.orgimg{zoom:.55;transform:none!important;opacity:1!important}
+/* 15 gobernanza */
+.pt .rw{grid-template-columns:60px 1fr;row-gap:6px;padding:20px 0}.pt .rw p{grid-column:2;font-size:28px}.pt .rw b{font-size:36px}.pt .rw .n{font-size:34px}
+/* 16 viaje */
+.pt .vj{grid-template-columns:1fr;gap:26px}
+.pt .vside b{font-size:32px}.pt .vside p{font-size:26px}
+.pt .docs{flex-direction:row}.pt .docs img{width:48%;max-height:240px}
+.pt .cycle{font-size:26px}
+.pt .cols{grid-template-columns:1fr 1fr;gap:26px 14px}
+.pt .vc:nth-child(5),.pt .vc:nth-child(6){grid-column:1/-1}
+.pt .vcard{height:auto!important;min-height:330px;padding:22px 18px}
+.pt .vcard h4{font-size:30px}.pt .vcard p,.pt .vcard.left p{font-size:23px}.pt .vcard em{font-size:22px}.pt .vcard strong{font-size:21px}
+.pt .mg b{font-size:24px}.pt .mg p{font-size:22px}.pt .eqs span{font-size:21px;padding:7px 0}
+.pt .async{font-size:24px;padding:14px 20px}
+/* 17 MIA */
+.pt .mia{grid-template-columns:1fr;gap:36px}.pt .mia img{width:420px;height:440px;justify-self:center}
+.pt .mia h2.big{font-size:110px!important}.pt .mia li{font-size:34px}
+/* 18 AWAKE */
+.pt .aw{grid-template-columns:1fr;gap:40px}.pt .awc h3{min-height:0;font-size:32px}.pt .awmark{font-size:40px}
+/* 19 casos */
+.pt .cases{grid-template-columns:1fr 1fr;gap:18px}.pt .case{padding:24px 22px}.pt .case b{font-size:32px}.pt .case span{font-size:20px}.pt .case p{font-size:25px}
+.pt .total{flex-direction:column;gap:6px}.pt .total .v{font-size:100px}.pt .total p{font-size:30px}
+/* 20 cierre */
+.pt #s24 .big{font-size:78px!important}
+.pt .handles{flex-direction:column;gap:26px;margin-top:50px;font-size:30px}
+
 /* print */
 @page{size:1920px 1080px;margin:0}
 body.print{overflow:visible;background:var(--navy)}
@@ -630,7 +720,7 @@ const hooks={
  s16(st){$('#prog').style.width=(Math.min(st,5)/5*100)+'%'},
  s17(st){const pcs=$$('#eq .pc'),res=$$('#res > div');pcs.forEach((p,i)=>p.classList.toggle('miss',st>=1&&st<=5&&i===st-1));
    res.forEach((r,i)=>r.classList.toggle('on',(st===0&&i===0)||(st>=1&&st<=5&&i===st)))},
- s21(st){const n=Math.max(0,Math.min(st,7)-1),f=$('#vfill'),vc=$$('#s21 .vc');if(!n){f.style.width='0px';return}const sp=f.parentElement;f.style.width=(vc[n-1].offsetLeft+vc[n-1].offsetWidth-sp.offsetLeft)+'px'}
+ s21(st){if(PT){$('#vfill').style.width=st>=2?'100%':'0px';return}const n=Math.max(0,Math.min(st,7)-1),f=$('#vfill'),vc=$$('#s21 .vc');if(!n){f.style.width='0px';return}const sp=f.parentElement;f.style.width=(vc[n-1].offsetLeft+vc[n-1].offsetWidth-sp.offsetLeft)+'px'}
 };
 
 /* ---- render ---- */
@@ -652,28 +742,46 @@ function prev(){if(step>0){step--;apply(-1)}else if(idx>0){idx--;step=+slides[id
   apply(-1)}}
 
 /* ---- scale ---- */
-function fit(){const vv=window.visualViewport,w=vv?vv.width:innerWidth,h=vv?vv.height:innerHeight;
+function fit(){if(PT)return;const vv=window.visualViewport,w=vv?vv.width:innerWidth,h=vv?vv.height:innerHeight;
  const cs=getComputedStyle(document.documentElement),sl=parseFloat(cs.getPropertyValue('--sl'))||0,sr=parseFloat(cs.getPropertyValue('--sr'))||0;
  const W=Math.max(1920,1080*w/h),H=Math.max(1080,1920*h/w),k=w/W,el=sl/k,er=sr/k;
  stage.style.width=W+'px';stage.style.height=H+'px';
  stage.style.setProperty('--gx',Math.max((W-1920)/2,el,er)+'px');stage.style.setProperty('--gy',((H-1080)/2)+'px');
  stage.style.setProperty('--el',el+'px');stage.style.setProperty('--er',er+'px');
  stage.style.left=(w/2)+'px';stage.style.top=(h/2)+'px';stage.style.transform=`translate(-50%,-50%) scale(${k})`}
-addEventListener('resize',fit);addEventListener('orientationchange',()=>setTimeout(fit,250));window.visualViewport&&visualViewport.addEventListener('resize',fit);
+/* ---- modo vertical: documento con scroll ---- */
+let PT=false,io=null,cyc=null;
+const wantPT=()=>innerHeight>innerWidth*1.05&&innerWidth<1100;
+function setStep(s,k){const n=+s.dataset.steps;for(let j=1;j<=9;j++)s.classList.toggle('st'+j,j<=k);
+ $$('[data-s]',s).forEach(el=>{const on=k>=+el.dataset.s;el.classList.toggle('on',on);
+   $$('.count',el).forEach(c=>{if(on&&!c._done){c._done=1;runCount(c)}})});
+ hooks[s.id]&&hooks[s.id](k,1)}
+function reveal(s){if(s._rev)return;s._rev=1;const n=+s.dataset.steps;
+ if(s.id==='s17'){let k=0;cyc=setInterval(()=>{if(!PT){clearInterval(cyc);return}k=k%5+1;setStep(s,k)},2200);setStep(s,1);return}
+ for(let k=1;k<=n;k++)setTimeout(()=>{if(PT)setStep(s,k)},350*k)}
+function setMode(){const pt=wantPT();
+ if(pt){document.documentElement.style.setProperty('--z',(innerWidth/760).toFixed(4))}
+ if(pt===PT){if(!pt)fit();return}
+ PT=pt;document.documentElement.classList.toggle('pt',pt);
+ if(pt){clearInterval(cyc);slides.forEach(s=>{s._rev=0;$$('[data-s]',s).forEach(el=>el.classList.remove('on'));for(let j=1;j<=9;j++)s.classList.remove('st'+j)});
+   if(!io)io=new IntersectionObserver(es=>es.forEach(e=>{if(PT&&e.isIntersecting)reveal(e.target)}),{threshold:.2});
+   slides.forEach(s=>{io.unobserve(s);io.observe(s)});
+ }else{clearInterval(cyc);$$('.count').forEach(c=>{c._done=0});fit();go(idx,0)}}
+addEventListener('resize',setMode);addEventListener('orientationchange',()=>setTimeout(setMode,250));window.visualViewport&&visualViewport.addEventListener('resize',setMode);
 
 /* ---- input ---- */
-addEventListener('keydown',e=>{const k=e.key;
+addEventListener('keydown',e=>{if(PT)return;const k=e.key;
  if(['ArrowRight','PageDown',' ','Enter','ArrowDown'].includes(k)){e.preventDefault();next()}
  else if(['ArrowLeft','PageUp','ArrowUp','Backspace'].includes(k)){e.preventDefault();prev()}
  else if(k==='f'||k==='F'){try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})}catch(e){}}
  else if(k==='b'||k==='B'||k==='.'){$('#black').classList.toggle('on')}
  else if(k==='Home')go(0,0); else if(k==='End')go(slides.length-1,0)});
 let tx=null,ty=null;
-addEventListener('touchstart',e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
-addEventListener('touchend',e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;
+addEventListener('touchstart',e=>{if(PT)return;tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
+addEventListener('touchend',e=>{if(PT||tx===null)return;const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;
  if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)){dx<0?next():prev()}else if(Math.abs(dx)<10&&Math.abs(dy)<10)next();tx=null;e.preventDefault()},{passive:false});
-addEventListener('click',e=>{if(e.pointerType==='touch')return;if($('#black').classList.contains('on')){$('#black').classList.remove('on');return}next()});
-addEventListener('contextmenu',e=>{e.preventDefault();prev()});
+addEventListener('click',e=>{if(PT||e.pointerType==='touch')return;if($('#black').classList.contains('on')){$('#black').classList.remove('on');return}next()});
+addEventListener('contextmenu',e=>{if(PT)return;e.preventDefault();prev()});
 
 /* ---- start ---- */
 if(PRINT){document.body.classList.add('print');
@@ -682,7 +790,7 @@ if(PRINT){document.body.classList.add('print');
    $$('[data-s]',s).forEach(el=>el.classList.add('on'));$$('.count',s).forEach(c=>c.textContent=fmt(+c.dataset.to,c));
    hooks[s.id]&&hooks[s.id](step,1);
    const l=$('#logo').cloneNode();l.removeAttribute('id');l.className='plogo';s.appendChild(l)});
-}else{const h=parseInt(location.hash.slice(1));fit();go(isNaN(h)?0:h-1,0)}
+}else{const h=parseInt(location.hash.slice(1));idx=isNaN(h)?0:Math.max(0,Math.min(slides.length-1,h-1));setMode();if(!PT){fit();go(idx,0)}}
 window.__deck={go,next,prev,count:slides.length,steps:i=>+slides[i].dataset.steps};
 })();
 </script>
