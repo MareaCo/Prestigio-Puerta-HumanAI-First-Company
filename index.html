@@ -252,6 +252,38 @@ sup{font-size:.45em;vertical-align:.9em;color:var(--lime)}
 .you{position:absolute;left:28.6%;top:32.2%;width:14.8%;height:15.6%;border:4px solid var(--lime);border-radius:12px;opacity:0;transition:opacity .5s .7s}
 #s22b.st2 .you{opacity:1;animation:youp 1.8s ease-out .7s infinite}
 @keyframes youp{0%{box-shadow:0 0 0 0 rgba(203,211,75,.7)}100%{box-shadow:0 0 0 26px rgba(203,211,75,0)}}
+/* S puertas */
+.doors{position:relative;display:grid;grid-template-columns:560px 1fr 560px;grid-template-rows:1fr 1fr;gap:28px 0;margin-top:44px;height:620px}
+.dlines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.dl{stroke:var(--lime);stroke-width:3;stroke-dasharray:100;stroke-dashoffset:100;opacity:.7;transition:stroke-dashoffset .9s var(--ease),opacity .6s}
+#sP.st2 .dl.d1,#sP.st3 .dl.d2,#sP.st4 .dl.d3,#sP.st5 .dl.d4{stroke-dashoffset:0}
+#sP.st6 .dl{opacity:.18} #sP.st6 .dl.d4{opacity:1;stroke-width:5}
+.door{background:var(--navy2);border:2px solid rgba(255,255,255,.12);border-radius:24px;padding:30px 36px;display:flex;flex-direction:column;gap:8px;position:relative;transition:opacity .7s,border-color .7s,box-shadow .7s,transform .7s var(--ease)}
+.door span{font-family:P;font-weight:600;font-size:24px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
+.door b{font-family:P;font-weight:700;font-size:46px;line-height:1.05}
+.door p{font-size:28px;line-height:1.3;color:var(--muted)}
+.door em{font-style:normal;font-family:P;font-weight:700;font-size:26px;color:var(--lime);margin-top:auto}
+.door strong{position:absolute;right:24px;top:-20px;background:var(--lime);color:var(--navy);font-family:P;font-weight:700;font-size:22px;padding:6px 18px;border-radius:20px;opacity:0;transform:translateY(8px);transition:opacity .6s .5s,transform .6s .5s}
+.door.d1{grid-column:1;grid-row:1}.door.d2{grid-column:1;grid-row:2}.door.d4{grid-column:3;grid-row:1}.door.d3{grid-column:3;grid-row:2}
+.core{grid-column:2;grid-row:1/3;align-self:center;justify-self:center;width:380px;height:380px;border-radius:50%;border:4px solid var(--lime);background:var(--navy);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px;position:relative;box-shadow:0 0 60px rgba(203,211,75,.18)}
+.core i{position:absolute;inset:-4px;border-radius:50%;border:3px solid var(--lime);opacity:0}
+#sP.st1 .core i{animation:corep 3s ease-out infinite}
+@keyframes corep{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.35);opacity:0}}
+.core small{font-family:P;font-weight:600;font-size:24px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
+.core b{font-family:P;font-weight:700;font-size:72px;line-height:1;margin:8px 0 14px}
+.core p{font-size:26px;line-height:1.3;color:var(--muted)}
+.core em{font-family:Georgia,serif;font-style:italic;font-size:24px;color:var(--lime);margin-top:14px}
+#sP.st6 .door:not(.d4){opacity:.35}
+#sP.st6 .door.d4{border-color:var(--lime);box-shadow:0 0 50px rgba(203,211,75,.35);transform:scale(1.03)}
+#sP.st6 .door.d4 strong{opacity:1;transform:none}
+/* vertical */
+.pt .doors{display:flex;flex-direction:column;height:auto;gap:18px;margin-top:36px}
+.pt .dlines{display:none}
+.pt .core{order:-1;width:340px;height:340px;margin:10px auto 20px}.pt .core b{font-size:60px}.pt .core p{font-size:24px}
+.pt .door{padding:24px 28px}.pt .door b{font-size:38px}.pt .door p{font-size:26px}.pt .door em{font-size:24px}
+.pt .door.d4{order:5}
+.pt #sP.st6 .door:not(.d4){opacity:1}
 /* S21 journey */
 .vj{display:grid;grid-template-columns:200px minmax(0,1fr) 200px;gap:22px;margin-top:22px}
 .vside{display:flex;flex-direction:column;gap:10px;padding-top:4px}
@@ -539,6 +571,25 @@ body.print .plogo{display:block}
 <section class="slide" id="s14" data-steps="0">
   <div class="bar"></div>
   <h2 class="big">Intervenir sin <span class="lime">comprender</span>, es la forma más cara de <span class="lime">no transformar</span> nada.</h2>
+</section>
+
+<!-- puertas -->
+<section class="slide" id="sP" data-steps="6" style="padding-top:70px;padding-bottom:120px">
+  <div class="kicker">Cuatro puertas, un solo núcleo</div>
+  <h2 style="font-size:64px;max-width:1500px">Entres por la puerta que entres, todos los procesos hablan el mismo idioma</h2>
+  <div class="doors">
+    <svg class="dlines" viewBox="0 0 1620 620" preserveAspectRatio="none">
+      <line class="dl d1" x1="660" y1="250" x2="560" y2="150" pathLength="100"/>
+      <line class="dl d2" x1="660" y1="370" x2="560" y2="470" pathLength="100"/>
+      <line class="dl d3" x1="960" y1="370" x2="1060" y2="470" pathLength="100"/>
+      <line class="dl d4" x1="960" y1="250" x2="1060" y2="150" pathLength="100"/>
+    </svg>
+    <div class="door d1" data-s="2"><span>01 · Cabeza</span><b>Estrategia</b><p>No sabemos la dirección. Nos falta claridad.</p><em>Método R²-ASK</em></div>
+    <div class="door d2" data-s="3"><span>02 · Sangre</span><b>Cultura</b><p>El reto está en la ejecución: lograr lo que está declarado.</p><em>Culture Map · Método CHART</em></div>
+    <div class="core" data-s="1"><i></i><small>El núcleo</small><b>EL SER</b><p>Claridad del desafío que se quiere movilizar</p><em>Track del SER</em></div>
+    <div class="door d4" data-s="5"><span>04 · Huesos</span><b>Human AI First</b><p>La tecnología no está transformando el negocio.</p><em>Método AWARE<sup>®</sup></em><strong>Hoy abrimos esta puerta</strong></div>
+    <div class="door d3" data-s="4"><span>03 · Corazón</span><b>Liderazgo y Talento</b><p>El ROL gestiona el cambio; el SER provoca la transformación.</p><em>LEAAD · Escuelas · Procesos individuales</em></div>
+  </div>
 </section>
 
 <!-- 15 -->
